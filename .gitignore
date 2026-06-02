@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+ENV/
+*.env
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+*.egg-info/
+build/
+dist/
+
+# Logs
+*.log
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Documentation builds
+docs/_build/
+
+# VS Code settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
